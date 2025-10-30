@@ -1,0 +1,113 @@
+
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+header {
+    background-color: #014d43;
+    color: gold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+header .logo:hover {
+    color: gold;
+    font-weight: normal;
+}
+
+header nav a {
+    color: #fff;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: gold;
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+    background-color: #111;
+    padding: 40px;
+    border: 1px solid #014d43;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: gold;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #222;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.login-container input::placeholder {
+    color: #aaa;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: gold;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background-color: #014d43;
+    color: #fff;
+}
+
+.login-container .links {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-container .links a {
+    color: gold;
+    text-decoration: none;
+}
+
+.login-container .links a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #014d43;
+    color: #fff;
+    font-size: 14px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
